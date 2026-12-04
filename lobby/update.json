@@ -1,0 +1,8 @@
+{
+  "version": "0.2.297",
+  "build": 297,
+  "sha256": "0e6395886e65700c4a3b6ca14e56e7e03795c24371debe46289c0d69bcc3c316",
+  "size": 12844880,
+  "zip": "https://raw.githubusercontent.com/yurchornyi/downloads/main/lobby/Lobby.zip",
+  "notes": "Xbox button hold is Windows' switcher; TV mode; touch and swipes; Library button opens the library; library search (#69)"
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "application_id": "kik.app",
+  "version_code": 96,
+  "version_name": "1.58",
+  "min_sdk": 24,
+  "apk_name": "KIK.apk",
+  "apk_url": "https://raw.githubusercontent.com/yurchornyi/downloads/main/kik/KIK.apk",
+  "size_bytes": 13716713,
+  "sha256": "34fd885ca622929dd12d24a0e3492bad425d9e8d7a11bd58a946a224fab078de",
+  "signer_sha256": "d8708680a4ebfee138bdb6a40bac6108e9200cb701f67026977147c3353add0a"
+}
