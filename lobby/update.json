@@ -1,0 +1,8 @@
+{
+  "version": "0.5",
+  "build": 313,
+  "sha256": "2faa60aa81514365625de952293f21c2eff265a9249fb3f298ec11648cac9d7e",
+  "size": 12865590,
+  "zip": "https://raw.githubusercontent.com/yurchornyi/downloads/main/lobby/Lobby.zip",
+  "notes": "Lobby: battery panel, library fade, switcher, Xbox panel live, lights without false or late flashes (#74)"
+}
