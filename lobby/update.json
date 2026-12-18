@@ -1,0 +1,8 @@
+{
+  "version": "0.8",
+  "build": 320,
+  "sha256": "047345a0b83f20e4d5ce34aff0e818f534b99d74139ec3d574cdacc4451e80ae",
+  "size": 12872081,
+  "zip": "https://raw.githubusercontent.com/yurchornyi/downloads/main/lobby/Lobby.zip",
+  "notes": "Update by itself: separate switches for programs and games (#77)"
+}
