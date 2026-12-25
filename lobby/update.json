@@ -1,0 +1,8 @@
+{
+  "version": "2.3",
+  "build": 353,
+  "sha256": "6ce0fd455444d186a581dd881e0d8fb132245279818df2da91818c8f28bcf6c4",
+  "size": 12907553,
+  "zip": "https://raw.githubusercontent.com/yurchornyi/downloads/main/lobby/Lobby.zip",
+  "notes": "Xbox button's window redrawn; the search's heading; a waiting update marked in the menu (#92)"
+}
