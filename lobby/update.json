@@ -1,0 +1,8 @@
+{
+  "version": "3.5",
+  "build": 377,
+  "sha256": "cb397aa921d5cc6ac291784a46e79a0103cf71f1c88804f7242aa32cf929271a",
+  "size": 12781476,
+  "zip": "https://raw.githubusercontent.com/yurchornyi/downloads/main/lobby/Lobby.zip",
+  "notes": "The Store page Windows opens for Game Bar is closed (#104)"
+}
